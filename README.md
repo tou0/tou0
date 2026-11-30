@@ -17,7 +17,7 @@
 ```
 $ cat identity.txt
 based_in    : eu
-role        : cloud intern
+role        : cloud student
 interests   : reverse engineering, network, low-level
 currently   : learning things
 philosophy  : information wants to be free
